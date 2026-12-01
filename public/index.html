@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="NexoraKeysystem — verificação de acesso e gerenciamento de chaves.">
+  <title>NexoraKeysystem — Access Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/config.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="/" aria-label="NexoraKeysystem home">
+      <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 27 9.4v13.2L16 29 5 22.6V9.4L16 3Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m11 16 3.2 3.2L21.5 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span>NEXORA<span class="brand-light">KEYSYSTEM</span></span>
+    </a>
+    <nav><a href="/how-it-works">Como funciona</a><a href="/status">Status</a><a class="nav-pill" href="/keygeneratorvericationbypass">Verificação <span>↗</span></a></nav>
+  </header>
+
+  <main class="wrap hero">
+    <div class="eyebrow"><span class="pulse"></span> ACCESS PORTAL <span class="eyebrow-line"></span> V1.0</div>
+    <div class="hero-grid">
+      <section class="hero-copy">
+        <div class="tag">✦ &nbsp; SECURE KEY GENERATION</div>
+        <h1>Seu acesso.<br><span class="gradient-text">Do seu jeito.</span></h1>
+        <p class="lead">Uma experiência simples para verificar seu acesso e gerenciar sua chave Nexora, com validação no servidor e expiração automática.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/keygeneratorvericationbypass">Começar verificação <span>→</span></a>
+          <a class="btn btn-ghost" href="/how-it-works">Saiba mais</a>
+        </div>
+        <div class="trust-row"><span>◈ Sessão individual</span><span>◷ Validade de 24h</span><span>⌁ Uso único</span></div>
+      </section>
+      <section class="visual-card" aria-label="Prévia do painel">
+        <div class="card-top"><span class="window-dots"><i></i><i></i><i></i></span><span class="mono tiny">NEXORA / ACCESS</span><span class="live"><b></b> SYSTEM ONLINE</span></div>
+        <div class="orb-wrap"><div class="orb"><div class="orb-core">N<span>✦</span></div></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div></div>
+        <div class="preview-label"><span class="muted">ACCESS STATUS</span><strong><i class="status-dot"></i> Aguardando verificação</strong></div>
+        <div class="progress-track"><span></span></div>
+        <div class="preview-bottom"><span class="mono">SESSION: ENCRYPTED</span><span class="mono">TTL: 24:00:00</span></div>
+      </section>
+    </div>
+
+    <section class="feature-grid">
+      <article class="feature"><span class="feature-icon">⌘</span><h3>Verificação segura</h3><p>O acesso é conferido no servidor. Abrir uma URL diretamente não libera uma chave.</p></article>
+      <article class="feature"><span class="feature-icon">◷</span><h3>24 horas de acesso</h3><p>Cada chave tem um prazo de validade contado a partir da emissão.</p></article>
+      <article class="feature"><span class="feature-icon">⛨</span><h3>Uso único</h3><p>Uma sessão verificada pode emitir apenas uma chave, sem reutilizar o mesmo token.</p></article>
+    </section>
+    <footer class="footer"><span>© 2026 NEXORAKEYSYSTEM</span><span>BUILT FOR A BETTER ACCESS FLOW <b>✦</b></span><a href="/privacy">Privacidade</a></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

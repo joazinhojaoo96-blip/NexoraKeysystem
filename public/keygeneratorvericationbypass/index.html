@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <title>Verification Gate — NexoraKeysystem</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css"><script src="/config.js" defer></script><script src="/app.js" defer></script>
+</head>
+<body><div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<header class="topbar wrap"><a class="brand" href="/"><span class="brand-mark">✦</span><span>NEXORA<span class="brand-light">KEYSYSTEM</span></span></a><nav><a href="/">Início</a><a href="/how-it-works">Como funciona</a></nav></header>
+<main class="wrap subpage">
+  <div class="eyebrow"><span class="pulse"></span> SECURE VERIFICATION GATE</div>
+  <section class="verify-panel">
+    <div class="verify-symbol">⛨</div>
+    <div class="tag">STEP 01 / ACCESS CHECK</div>
+    <h1>Verifique seu <span class="gradient-text">acesso.</span></h1>
+    <p class="lead centered">Sua sessão é individual. A chave só será liberada depois que o servidor confirmar a conclusão da etapa externa.</p>
+    <div class="check-list">
+      <div><span class="check-number">01</span><span><b>Criar sessão</b><small>Um identificador temporário e exclusivo.</small></span><em>READY</em></div>
+      <div><span class="check-number">02</span><span><b>Concluir verificação</b><small>O provedor confirma a etapa de forma segura.</small></span><em>PENDING</em></div>
+      <div><span class="check-number">03</span><span><b>Receber sua key</b><small>Uma chave, válida por 24 horas.</small></span><em>LOCKED</em></div>
+    </div>
+    <button class="btn btn-primary btn-wide" id="startVerification">Iniciar verificação <span>→</span></button>
+    <div class="notice" id="verificationMessage">Integração externa ainda não configurada. Você pode criar uma sessão de teste, mas nenhuma key será emitida até a validação oficial estar ativa.</div>
+    <div class="session-line"><span class="mono">SESSION STATUS</span><strong id="sessionStatus">NOT STARTED</strong></div>
+  </section>
+  <p class="back-link"><a href="/">← Voltar ao portal</a></p>
+  <footer class="footer"><span>© 2026 NEXORAKEYSYSTEM</span><span>SECURE BY DESIGN ✦</span><a href="/privacy">Privacidade</a></footer>
+</main><div class="toast" id="toast" role="status" aria-live="polite"></div></body></html>
